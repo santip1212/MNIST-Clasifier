@@ -1,0 +1,43 @@
+# Build trees and compiler products
+/build*/
+/cmake-build*/
+/dist/
+/Debug/
+/Release/
+/external/
+/libtensorflow/
+/tensorflow_c/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+.ninja_deps
+.ninja_log
+build.ninja
+*.exe
+*.dll
+*.lib
+*.a
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+
+# IDE and local configuration
+.vs/
+.vscode/
+.qtcreator/
+*.user
+*.user.*
+CMakeUserPresets.json
+.mnist-repo-prepared
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+mnist_saved_model/
+
+# The small trained model file model/frozen_model.pb is deliberately tracked.

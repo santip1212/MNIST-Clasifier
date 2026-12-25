@@ -1,0 +1,22 @@
+LIBRARY tensorflow.dll
+EXPORTS
+    TF_DeleteBuffer
+    TF_DeleteGraph
+    TF_DeleteImportGraphDefOptions
+    TF_DeleteSession
+    TF_DeleteSessionOptions
+    TF_DeleteStatus
+    TF_DeleteTensor
+    TF_GetCode
+    TF_GraphImportGraphDef
+    TF_GraphOperationByName
+    TF_Message
+    TF_NewBufferFromString
+    TF_NewGraph
+    TF_NewImportGraphDefOptions
+    TF_NewSession
+    TF_NewSessionOptions
+    TF_NewStatus
+    TF_NewTensor
+    TF_SessionRun
+    TF_TensorData

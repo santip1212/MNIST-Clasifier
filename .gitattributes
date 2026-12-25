@@ -1,0 +1,6 @@
+* text=auto
+*.pb binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.bmp binary
